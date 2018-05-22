@@ -1,0 +1,1 @@
+[常见资源索引](https://github.com/Awareness0303/Hearing-Resource/wiki)
